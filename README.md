@@ -1,6 +1,6 @@
 # 237 Streets of the Worlds
 
-Jeu d'exploration urbaine en 3D couvrant le Cameroun.
+Un jeu vidéo 3D Type GTA basé sur les données réelles géographiques du monde entier. Tous les pays, villes, quartier du monde entier dans un seul jeu vidéo.
 
 ## Lancer le jeu
 
