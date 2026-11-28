@@ -8,6 +8,38 @@ Un jeu vidéo 3D Type GTA basé sur les données réelles géographiques du mond
 ![Stars](https://img.shields.io/github/stars/METADIDOMIOFFICIEL/237-Streets-Of-The-Worlds?style=social)
 ![Issues](https://img.shields.io/github/issues/[METADIDOMIOFFICIEL/237-Streets-Of-The-Worlds])
 
+## 📸 Aperçu 
+
+| Carte du monde | 
+|---------|
+| ![](/docs/nouvelle-carte.jpg)
+| Inondations| 
+|---------|
+| ![](/docs/flood-douala-ndokotti-v3.png)
+| nintendo | 
+|---------|
+| ![](/docs/manette-nintendo.jpg)
+| Manette xbox prise en charge | 
+|---------|
+| ![](/docs/manette-xbox.jpg)
+| Manette playstation prise en charge | 
+|---------|
+| ![](/docs/manette-playstation.jpg)
+| Lumiere la nuit | 
+|---------|
+| ![](/docs/courant1.jpg)
+| Delestages | 
+|---------|
+| ![](/docs/coupure1.jpg)
+| Monfebe vue aerienne | 
+|---------|
+| ![](/docs/monfebe_vue_aerienne.jpg)
+| Conduite de moto | 
+|---------|
+| ![](/docs/capture-moto.jpeg)
+| Telephone virtuel | 
+|---------|
+| ![](/docs/capture-tel.png)
 ## Lancer le jeu
 
 Depuis ce dossier :
