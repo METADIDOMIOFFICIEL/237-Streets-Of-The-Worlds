@@ -1,0 +1,84 @@
+# 237 Streets of the Worlds
+
+Jeu d'exploration urbaine en 3D couvrant le Cameroun.
+
+## Licence
+
+Le projet est distribué sous GNU GPL version 3 uniquement (`GPL-3.0-only`). Consultez le fichier
+[LICENSE](./LICENSE) et le [texte officiel de la licence](https://www.gnu.org/licenses/gpl-3.0.txt).
+Les composants tiers et certains contenus peuvent avoir leurs propres conditions de licence.
+
+## Lancer le jeu
+
+Depuis ce dossier :
+
+```sh
+npm install
+npm run dev
+```
+
+Le serveur de développement écoute sur le port `3000`. Pour compiler et prévisualiser le build :
+
+```sh
+npm run lint
+npm run build
+npm run preview
+```
+
+Le build statique est créé dans `dist/`. Par défaut, il est servi à la racine du domaine.
+Pour le publier sous un sous-chemin :
+
+```sh
+STREETS_BASE_PATH="/jeu/" npm run build
+```
+
+## Version publique
+
+- Aucun compte ni service Brevola n'est nécessaire.
+- Progression, achats et sauvegardes restent dans le stockage local du navigateur.
+- Le jeu démarre en exploration libre. Il n'inclut aucun catalogue de missions.
+- L'avatar classique personnalisable est le seul modèle de joueur.
+- Les motos utilisent des modèles procéduraux; les fichiers GLB de motos ne sont pas inclus.
+- Les dialogues restent silencieux et aucun sous-titre n'est affiché.
+
+Les sauvegardes locales ne sont disponibles que sur le même navigateur et le même appareil.
+
+## Ajouter ses missions
+
+Créez `public/user-missions.json` dans votre copie du jeu. Sans ce fichier, l'exploration libre
+continue normalement. Le catalogue doit utiliser `version: 1` et peut contenir les groupes
+`yaounde`, `corridor` et `douala` (tableaux de missions), ainsi que `kribiFinale`
+(une mission ou `null`). Les identifiants de mission doivent être uniques.
+
+Exemple minimal :
+
+```json
+{
+  "version": 1,
+  "yaounde": [
+    {
+      "id": "livraison-1",
+      "codeName": "Livraison",
+      "title": "Livrer un colis",
+      "cityLabel": "Yaoundé",
+      "neighborhood": "Centre",
+      "districtLabel": "Centre-ville",
+      "description": "Apportez le colis au point indiqué.",
+      "rewardFcfa": 500,
+      "stages": [
+        {
+          "id": "depot",
+          "kind": "deliver",
+          "locationName": "Point de livraison",
+          "objective": "Livrer le colis",
+          "x": 0,
+          "z": 0
+        }
+      ]
+    }
+  ]
+}
+```
+
+Les types complets des missions et étapes sont définis par `CityMissionDef` et `MissionStageDef`
+dans `src/types.ts`.
