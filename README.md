@@ -3,8 +3,8 @@
 Un jeu vidéo 3D Type GTA basé sur les données réelles géographiques du monde entier. Tous les pays, villes, quartier du monde entier dans un seul jeu vidéo.
 
 [![Soutenir](https://img.shields.io/badge/soutenir-blue?style=for-the-badge)](https://ltwzsija.mychariow.shop/prd_0km48x4s/checkout)
-![Version](https://img.shields.io/badge/version-1.0.2-beta.14-blue)
-![License](https://img.shields.io/badge/license-GPL-3.0-green)
+![Version](https://img.shields.io/badge/version-1.0.2-blue)
+![License](https://img.shields.io/badge/license-GPL3-green)
 ![Stars](https://img.shields.io/github/stars/METADIDOMIOFFICIEL/237-Streets-Of-The-Worlds?style=social)
 ![Issues](https://img.shields.io/github/issues/[METADIDOMIOFFICIEL/237-Streets-Of-The-Worlds])
 
