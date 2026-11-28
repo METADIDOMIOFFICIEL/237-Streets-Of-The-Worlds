@@ -2,12 +2,6 @@
 
 Jeu d'exploration urbaine en 3D couvrant le Cameroun.
 
-## Licence
-
-Le projet est distribué sous GNU GPL version 3 uniquement (`GPL-3.0-only`). Consultez le fichier
-[LICENSE](./LICENSE) et le [texte officiel de la licence](https://www.gnu.org/licenses/gpl-3.0.txt).
-Les composants tiers et certains contenus peuvent avoir leurs propres conditions de licence.
-
 ## Lancer le jeu
 
 Depuis ce dossier :
@@ -82,3 +76,10 @@ Exemple minimal :
 
 Les types complets des missions et étapes sont définis par `CityMissionDef` et `MissionStageDef`
 dans `src/types.ts`.
+
+
+## Licence
+
+Le projet est distribué sous GNU GPL version 3 uniquement (`GPL-3.0-only`). Consultez le fichier
+[LICENSE](./LICENSE) et le [texte officiel de la licence](https://www.gnu.org/licenses/gpl-3.0.txt).
+Les composants tiers et certains contenus peuvent avoir leurs propres conditions de licence.
