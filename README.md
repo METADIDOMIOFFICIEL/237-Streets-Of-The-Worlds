@@ -77,8 +77,9 @@ Exemple minimal :
 Les types complets des missions et étapes sont définis par `CityMissionDef` et `MissionStageDef`
 dans `src/types.ts`.
 
-buy_me_a_coffee: https://ltwzsija.mychariow.shop/prd_0km48x4s/checkout
+[buy_me_a_coffee](https://ltwzsija.mychariow.shop/prd_0km48x4s/checkout)
 
+Pour telechreger le ode source cliquer sur [237 Streets Of The Worlds](https://metadidomi-global.com/237-streets/) puis sur Open Source vous serez dans une autre page à l'interieur aller dans l'onglet 'Porteurs de projets'.
 ## Licence
 
 Le projet est distribué sous GNU GPL version 3 uniquement (`GPL-3.0-only`). Consultez le fichier
