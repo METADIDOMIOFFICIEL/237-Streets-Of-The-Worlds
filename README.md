@@ -77,6 +77,7 @@ Exemple minimal :
 Les types complets des missions et étapes sont définis par `CityMissionDef` et `MissionStageDef`
 dans `src/types.ts`.
 
+buy_me_a_coffee: https://ltwzsija.mychariow.shop/prd_0km48x4s/checkout
 
 ## Licence
 
